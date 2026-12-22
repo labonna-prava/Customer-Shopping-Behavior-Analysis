@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+.venv/
+venv/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
